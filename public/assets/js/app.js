@@ -300,22 +300,6 @@
       ),
     },
     {
-      title: 'CAD & SketchUp Tutoring B',
-      field: 'Software Tutoring | Interior Design',
-      thumb: 'assets/images/freelance03_thumb.jpg',
-      intro: { en: 'Completing Spatial Details with CAD & SketchUp Integration', ko: '캐드와 스케치업의 연동으로 완성하는 공간 디테일' },
-      pages: [null],
-      desc: projDesc(
-        "Lessons in drawing a plan in CAD and turning it into a 3D space in SketchUp.",
-        "CAD로 도면을 그리고, 그 도면을 스케치업에서 3D 공간으로 만드는 수업입니다.",
-        [
-          { cat: "CAD", tools: "AutoCAD" },
-          { cat: "Modeling", tools: "SketchUp" },
-          { cat: "Rendering", tools: "Enscape" },
-        ]
-      ),
-    },
-    {
       title: 'Architecture Software Tutoring B',
       field: 'Software Tutoring | Architecture Design',
       thumb: 'assets/images/freelance04_thumb.jpg',
@@ -459,21 +443,6 @@
       ),
     },
     {
-      title: 'CAD & SketchUp Tutoring E',
-      field: 'Software Tutoring | Interior Design',
-      thumb: 'assets/images/freelance13_thumb.jpg',
-      intro: { en: 'Building a Fast and Accurate Space Design Process', ko: '빠르고 정확한 공간 디자인 프로세스 구축하기' },
-      pages: [null],
-      desc: projDesc(
-        "Lessons in building a small house in 3D from its floor plan, including furniture and stairs.",
-        "평면도 한 장으로 작은 집을 3D로 만드는 수업입니다. 가구와 계단까지 직접 넣어 봅니다.",
-        [
-          { cat: "CAD", tools: "AutoCAD" },
-          { cat: "Modeling", tools: "SketchUp" },
-        ]
-      ),
-    },
-    {
       title: 'Overseas Architecture Design Tutoring A',
       field: 'Design Tutoring | Academic Portfolio',
       thumb: 'assets/images/freelance14_thumb.jpg',
@@ -537,27 +506,27 @@
       {
         label: 'Software & CAD Tutoring',
         note: '설계 프로그램의 기초를 다지는 튜터링',
-        indices: [0, 3, 1, 2, 6, 11, 12, 8],
+        indices: [0, 2, 1, 5, 10, 7],
       },
       {
         label: 'Rendering Tutoring',
         note: '사실적인 공간 표현을 위한 렌더링 트레이닝',
-        indices: [4],
+        indices: [3],
       },
       {
         label: 'Interior Modeling & Tutoring',
         note: '실제 공간을 위한 모델링과 병행 튜터링',
-        indices: [5, 7, 10],
+        indices: [4, 6, 9],
       },
       {
         label: 'Design Tutoring',
         note: '개념 설계와 포트폴리오 개발 멘토링',
-        indices: [9, 13],
+        indices: [8, 11],
       },
       {
         label: 'Freelance Commissions',
         note: '실측부터 도면까지, 독립 프리랜스 작업',
-        indices: [14, 15],
+        indices: [12, 13],
       },
     ],
   };
