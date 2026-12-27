@@ -61,6 +61,7 @@
         [
           { cat: "Main Modeling", tools: "Rhino" },
           { cat: "Documentation", tools: "AutoCAD" },
+          { cat: "Rendering", tools: "Higgsfield" },
           { cat: "Graphic Design", tools: "Illustrator, InDesign" },
         ]
       ),
