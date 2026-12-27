@@ -16,8 +16,6 @@
     return arr;
   }
 
-  const PLACEHOLDER_DESC = '프로젝트 설명이 곧 추가됩니다.';
-
   function pageRange(prefix, count){
     const arr = [];
     for(let i=1;i<=count;i++) arr.push('assets/images/'+prefix+'_p'+String(i).padStart(2,'0')+'.jpg');
@@ -30,111 +28,171 @@
 
   const ARCHITECTURE_PROJECTS = [
     {
-      title: 'THE NEXT EARTH',
-      field: 'Space Architecture | The Moon',
+      title: "THE NEXT EARTH",
+      field: "Space Architecture | The Moon",
       thumb: 'assets/images/arch_nextearth_thumb.jpg',
-      intro: { en: 'How can we inhabit the Moon?', ko: '달에서의 건축, 그 육하원칙은 무엇인가?' },
-      pages: ['https://youtu.be/3YwSd8TGetM'].concat(pageRange('arch_nextearth', 21)),
+      intro: { en: "How can we inhabit the Moon?", ko: "달에서의 건축, 그 육하원칙은 무엇인가?" },
+      pages: ['https://youtu.be/3YwSd8TGetM'].concat(pageRange('pf26_nextearth', 7)),
       desc: projDesc(
-        'Before anyone lives there, this project lays the uncrewed groundwork for a lunar settlement built through ISRU-based digital fabrication — I wrote the algorithm that drives it and built a robotic arm to prove the construction physically.',
-        '유인 정착에 앞선 무인 개발 단계로, ISRU(현지자원활용) 기반 디지털 패브리케이션으로 달 정착지를 짓는 알고리즘을 직접 만들고, 로봇팔까지 제작·코딩해 실제 시공 과정을 증명했습니다.',
+        "I drew a 20.2 km city line from maps of slope, sunlight, communication and ice at the lunar south pole. At its starting point, robots build the first settlement with regolith blocks.",
+        "달 남극의 경사, 햇빛, 통신, 얼음 지도에서 20.2 km의 도시 선을 찾았습니다. 그 시작점에 로봇이 레골리스 블록으로 첫 정착지를 짓습니다.",
         [
-          { cat: 'Main Modeling', tools: 'Rhino' },
-          { cat: 'Parametric Design', tools: 'Grasshopper' },
-          { cat: 'Simulation', tools: 'Kangaroo (in Grasshopper)' },
-          { cat: 'Rendering', tools: 'V-Ray' },
-          { cat: 'AI Video', tools: 'Deevid AI' },
-          { cat: 'Physical Prototyping', tools: 'Arduino, Python' },
-          { cat: 'Documentation', tools: 'AutoCAD' },
-          { cat: 'Graphic Design', tools: 'Photoshop, Illustrator' },
-          { cat: 'Video Editing', tools: 'Premiere Pro' },
+          { cat: "Main Modeling", tools: "Rhino" },
+          { cat: "Parametric Design", tools: "Grasshopper" },
+          { cat: "Simulation", tools: "Kangaroo (in Grasshopper)" },
+          { cat: "Rendering", tools: "V-Ray" },
+          { cat: "AI Video", tools: "Deevid AI" },
+          { cat: "Physical Prototyping", tools: "Arduino, Python" },
+          { cat: "Documentation", tools: "AutoCAD" },
+          { cat: "Graphic Design", tools: "Photoshop, Illustrator" },
+          { cat: "Video Editing", tools: "Premiere Pro" },
         ]
       ),
     },
     {
-      title: 'UN-COVERING',
-      field: 'Market Renovation | Tongin Market, Seoul, Korea',
+      title: "24HILL",
+      field: "Community Center | Apgujeong, Seoul, Korea",
+      thumb: 'assets/images/pf26_24hill_thumb.jpg',
+      intro: { en: "What if a community center were a hill, open 24 hours?", ko: "주민센터가 24시간 열린 언덕이라면?" },
+      pages: pageRange('pf26_24hill', 7),
+      desc: projDesc(
+        "I lifted the blocked ground between a school and a shopping center into a roof hill that starts from the sidewalk. Below it are a community center and spaces open 24 hours.",
+        "학교와 상가 사이의 막힌 땅을 들어 올려, 인도에서 바로 이어지는 지붕 언덕을 만들었습니다. 그 아래에 주민센터와 24시간 열린 공간을 두었습니다.",
+        [
+          { cat: "Main Modeling", tools: "Rhino" },
+          { cat: "Documentation", tools: "AutoCAD" },
+          { cat: "Graphic Design", tools: "Illustrator, InDesign" },
+        ]
+      ),
+    },
+    {
+      title: "UN-COVERING",
+      field: "Market Renovation | Tongin Market, Seoul, Korea",
       thumb: 'assets/images/arch_uncovering_thumb.jpg',
-      intro: { en: 'What does Tongin Market truly need?', ko: '통인시장에 진정 필요한 것은 무엇일까?' },
-      pages: ['assets/images/arch_uncovering_p1.jpg'],
+      intro: { en: "What does Tongin Market truly need?", ko: "통인시장에 진정 필요한 것은 무엇일까?" },
+      pages: pageRange('pf26_uncovering', 6),
       desc: projDesc(
-        "I resolved the market stalls' encroachment on the road with six shop-type-specific alternatives, folding the forgotten memory of the Baekundongcheon waterway into that same timber arcade to bring it back as a space for everyone.",
-        '통인시장 상인들이 도로를 침범해 쓰던 문제를 상점 유형별 6가지 대안으로 풀어내면서, 잊혀졌던 백운동천의 물길 기억까지 그 목구조 아케이드 안으로 함께 끌어들여 모두를 위한 공간으로 되살렸습니다.',
+        "Two covers hide Tongin Market: a buried stream and a steel arcade. I replaced the arcade with timber, gave each shop a front yard, and opened the old stream in two places.",
+        "통인시장은 복개된 옥류동천과 철골 아케이드, 두 겹으로 덮여 있습니다. 아케이드를 목구조로 바꾸고, 점포마다 앞마당을 만들고, 옛 물길을 두 곳에서 열었습니다.",
         [
-          { cat: 'Main Modeling', tools: 'Rhino' },
-          { cat: 'Rendering', tools: 'V-Ray' },
-          { cat: 'Documentation', tools: 'AutoCAD' },
-          { cat: 'Graphic Design', tools: 'Photoshop, Illustrator' },
+          { cat: "Main Modeling", tools: "Rhino" },
+          { cat: "Rendering", tools: "V-Ray" },
+          { cat: "Documentation", tools: "AutoCAD" },
+          { cat: "Graphic Design", tools: "Photoshop, Illustrator" },
         ]
       ),
     },
     {
-      title: 'RE:FLOW',
-      field: 'Urban Design | Paldal-gu, Suwon, Korea',
-      thumb: 'assets/images/arch_reflow_thumb.jpg',
-      intro: { en: 'How do we reconnect the forgotten footsteps of Suwon?', ko: '수원의 잊힌 발걸음을 어떻게 이을 것인가?' },
-      pages: ['assets/images/arch_reflow_p1.jpg', 'assets/images/arch_reflow_p2.jpg', 'assets/images/arch_reflow_p3.jpg', 'assets/images/arch_reflow_p4.jpg'],
-      desc: projDesc(
-        "Based on interviews with the people who actually work and live in the alley, this urban regeneration project reopens Suwon's forgotten waterway and footpaths — reviving a once-important street to connect a fading traditional market with a rising modern one.",
-        '그 골목에서 일하고 사는 사람들을 직접 인터뷰해서, 수원의 잊혀진 골목에 옛 물길과 발걸음을 다시 열어주는 도시재생 프로젝트입니다. 한때 중요했던 이 길을 되살려, 저물어가는 전통시장과 새로 피어나는 현대시장을 잇습니다.',
-        [
-          { cat: 'Main Modeling', tools: 'Rhino' },
-          { cat: 'Rendering', tools: 'V-Ray' },
-          { cat: 'Documentation', tools: 'AutoCAD' },
-          { cat: 'Graphic Design', tools: 'Photoshop, Illustrator' },
-        ]
-      ),
-    },
-    {
-      title: 'THE BISTRO',
-      field: 'Cultural Complex | Seoripul, Seoul, Korea',
+      title: "THE BISTRO",
+      field: "Cultural Complex | Seoripul, Seoul, Korea",
       thumb: 'assets/images/arch_bistro_thumb.jpg',
-      intro: { en: 'What are the fundamental roots of Seoripul?', ko: '서울 서리풀의 뿌리는 무엇일까?' },
-      pages: ['assets/images/arch_bistro_p1.jpg'],
+      intro: { en: "What are the fundamental roots of Seoripul?", ko: "서울 서리풀의 뿌리는 무엇일까?" },
+      pages: pageRange('pf26_bistro', 5),
       desc: projDesc(
-        'Roads were laid over the original landscape, and as each plot filled with people\'s ideas, the buildings seem to plant themselves from above — this project gives form to a root pushing up from somewhere beneath Seoripul.',
-        '원래 자연 위에 도로가 놓이고, 필지마다 사람들의 생각이 쌓이면서 건물들은 위에서 아래로 박히듯 들어섭니다. 서리풀 지하 어딘가에서 뚫고 올라오는 뿌리를 형태로 옮긴 프로젝트입니다.',
+        "Seoripul, the old name of Seocho, means rice. I drew one line from a rice seed and folded it into a building, with a seed laboratory at one end and a dining hall at the other.",
+        "서초동의 옛 이름 서리풀은 벼를 뜻합니다. 벼 씨앗에서 뽑은 한 줄을 띠로 접어, 한쪽은 종자연구소, 다른 쪽은 다이닝홀로 만들었습니다.",
         [
-          { cat: 'Main Modeling', tools: 'Rhino' },
-          { cat: 'Rendering', tools: 'Rumion' },
-          { cat: 'Documentation', tools: 'AutoCAD' },
-          { cat: 'Graphic Design', tools: 'Photoshop, Illustrator' },
+          { cat: "Main Modeling", tools: "Rhino" },
+          { cat: "Rendering", tools: "Lumion" },
+          { cat: "Documentation", tools: "AutoCAD" },
+          { cat: "Graphic Design", tools: "Photoshop, Illustrator" },
         ]
       ),
     },
     {
-      title: 'BLOOMING HEARTS IN EMPTINESS',
-      field: 'Park Pavilion | Nagasaki, Japan',
-      thumb: 'assets/images/arch_blooming_thumb.jpg',
-      intro: { en: 'How can we memorialize the tragedy of Nagasaki?', ko: '나가사키의 아픔을 어떻게 기억할 것인가?' },
-      pages: ['assets/images/arch_blooming_p1.jpg'],
+      title: "TRIBUTARY 796",
+      field: "Urban Regeneration | Paldal-gu, Suwon, Korea",
+      thumb: 'assets/images/arch_reflow_thumb.jpg',
+      intro: { en: "How do we reconnect the forgotten footsteps of Suwon?", ko: "수원의 잊힌 발걸음을 어떻게 이을 것인가?" },
+      pages: pageRange('pf26_tributary', 6),
       desc: projDesc(
-        "Nagasaki's atomic blast blooms into a pavilion, so that everyone remembers.",
-        '나가사키의 핵폭발은 하나의 파빌리온으로 피어나, 모두가 그날을 기억하게 합니다.',
+        "Visitors to Haenggung-dong stop at Jeongjo-ro. I added shops and a skywalk to an alley that was once a waterway, linking the neighborhood to the stream and the market.",
+        "행궁동 방문객의 발걸음은 정조로에서 끊깁니다. 옛 배수로였던 796번길 골목에 상점과 공중보행로를 넣어 행궁동과 수원천, 지동시장을 이었습니다.",
         [
-          { cat: 'Main Modeling', tools: 'Rhino' },
-          { cat: 'Rendering', tools: 'D5 Render' },
-          { cat: 'Documentation', tools: 'AutoCAD' },
-          { cat: 'Graphic Design', tools: 'Photoshop, Illustrator' },
+          { cat: "Main Modeling", tools: "Rhino" },
+          { cat: "Rendering", tools: "V-Ray" },
+          { cat: "Documentation", tools: "AutoCAD" },
+          { cat: "Graphic Design", tools: "Photoshop, Illustrator" },
         ]
       ),
     },
     {
-      title: 'Transforming Experiment on Mars',
-      field: 'Space Architecture | Mars',
+      title: "LUNAR ALGORITHMS",
+      field: "Computational Design | The Moon",
+      thumb: 'assets/images/pf26_lunar_thumb.jpg',
+      intro: { en: "Where should the first house on the Moon go?", ko: "달의 첫 집은 어디에 놓아야 할까?" },
+      pages: pageRange('pf26_lunar', 2),
+      desc: projDesc(
+        "I wrote an algorithm that finds sites and paths at the lunar south pole, then divided the domes and tunnels of the base into 1,337 blocks.",
+        "달 남극에서 집 자리와 길을 찾는 알고리즘을 만들고, 기지의 돔과 터널을 1,337개의 블록으로 나눴습니다.",
+        [
+          { cat: "Main Modeling", tools: "Rhino" },
+          { cat: "Parametric Design", tools: "Grasshopper" },
+          { cat: "Simulation", tools: "Kangaroo (in Grasshopper)" },
+        ]
+      ),
+    },
+    {
+      title: "ROBOTIC ASSEMBLY",
+      field: "Robotic Fabrication | Desktop Prototype",
+      thumb: 'assets/images/pf26_robot_thumb.jpg',
+      intro: { en: "Can a robot stack the blocks of a lunar base?", ko: "로봇이 달 기지의 블록을 쌓을 수 있을까?" },
+      pages: pageRange('pf26_robot', 2),
+      desc: projDesc(
+        "I built a six-motor robotic arm to test lunar block construction on a desk. It weighs a block, picks it up and stacks it.",
+        "달 기지의 블록 시공을 책상 위에서 시험하려고 모터 여섯 개로 로봇팔을 만들었습니다. 블록의 무게를 재고, 집어서 쌓습니다.",
+        [
+          { cat: "Physical Prototyping", tools: "Arduino, Python" },
+          { cat: "Parametric Design", tools: "Grasshopper" },
+        ]
+      ),
+    },
+    {
+      title: "TRANSFORMING ARCHITECTURE",
+      field: "Structural Research | Tensegrity",
       thumb: 'assets/images/arch_mars_thumb.jpg',
-      intro: { en: 'What if architecture could transform?', ko: "영화 '트랜스포머'를 본 후, 건축의 변화를 상상하다." },
-      pages: ['assets/video/arch_mars_p1.mp4'],
+      intro: { en: "What if architecture could transform?", ko: "영화 '트랜스포머'를 본 후, 건축의 변화를 상상하다." },
+      pages: pageRange('pf26_transform', 2),
       desc: projDesc(
-        'Like Galvatron transforming in the movie Transformers — how do you analyze a structure where tetrahedral tensegrity units drop onto Mars and reshape themselves into a cube?',
-        '영화 트랜스포머의 갈바트론처럼, 화성으로 이주할 때 정사면체 텐세그리티 유닛이 떨어져 정육면체로 변하는 구조는 어떻게 분석할 수 있을까요?',
+        "Inspired by Galvatron in Transformers, I studied a tensegrity unit that drops as a tetrahedron and becomes a cube you can live in.",
+        "영화 트랜스포머의 갈바트론에서 출발했습니다. 정사면체로 떨어져 정육면체 집으로 바뀌는 텐세그리티 구조를 연구했습니다.",
         [
-          { cat: 'Main Modeling', tools: 'Rhino' },
-          { cat: 'Parametric Design', tools: 'Grasshopper' },
-          { cat: 'Simulation', tools: 'Kangaroo (in Grasshopper)' },
-          { cat: 'Structural Analysis', tools: 'Karamba3D (in Grasshopper)' },
-          { cat: 'Rendering', tools: 'V-Ray' },
-          { cat: 'AI Video', tools: 'Deevid AI' },
+          { cat: "Parametric Design", tools: "Grasshopper" },
+          { cat: "Simulation", tools: "Kangaroo (in Grasshopper)" },
+          { cat: "Structural Analysis", tools: "Karamba3D (in Grasshopper)" },
+          { cat: "Physical Prototyping", tools: "3D Printing" },
+        ]
+      ),
+    },
+    {
+      title: "NUCLEAR MEMORIAL",
+      field: "Memorial Pavilion | Nagasaki, Japan",
+      thumb: 'assets/images/arch_blooming_thumb.jpg',
+      intro: { en: "How can we memorialize the tragedy of Nagasaki?", ko: "나가사키의 아픔을 어떻게 기억할 것인가?" },
+      pages: pageRange('pf26_memorial', 2),
+      desc: projDesc(
+        "A memorial pavilion at ground zero in Nagasaki. Eight petals rise from the sunken ground and open to the sky.",
+        "나가사키 원폭 폭심지에 놓은 추모 파빌리온입니다. 움푹 파인 바닥에서 여덟 장의 꽃잎이 피어나 하늘로 열립니다.",
+        [
+          { cat: "Main Modeling", tools: "Rhino" },
+          { cat: "Parametric Design", tools: "Grasshopper, PanelingTools" },
+          { cat: "Rendering", tools: "D5 Render" },
+          { cat: "Graphic Design", tools: "Photoshop, Illustrator" },
+        ]
+      ),
+    },
+    {
+      title: "EXHIBITION STAND",
+      field: "Design & Build | Graduation Exhibition",
+      thumb: 'assets/images/pf26_stand_thumb.jpg',
+      intro: { en: "How do you build a stand from 76 pieces of timber?", ko: "각재 76개로 전시대를 어떻게 만들까?" },
+      pages: pageRange('pf26_stand', 1),
+      desc: projDesc(
+        "The display tables and panel wall for our graduation exhibition. I planned the parts and the cutting, and two of us assembled it.",
+        "졸업전시에 쓴 전시대와 패널 벽입니다. 부재와 재단을 직접 계획하고, 두 명이 함께 조립했습니다.",
+        [
+          { cat: "Main Modeling", tools: "Rhino" },
+          { cat: "Documentation", tools: "AutoCAD" },
         ]
       ),
     },
@@ -212,7 +270,16 @@
       thumb: 'assets/images/freelance01_thumb.jpg',
       intro: { en: 'Mastering the Essential Workflow for Architectural Design', ko: '건축 디자인의 뼈대를 세우는 필수 프로그램 워크플로우' },
       pages: pageRange('freelance01', 1),
-      desc: PLACEHOLDER_DESC,
+      desc: projDesc(
+        "Seven lessons for an interior design student. We went from drawing plans to 3D modeling, rendering and a final panel.",
+        "실내디자인 전공생과 함께한 7회 수업입니다. 도면 그리기부터 3D 모델링, 렌더링, 패널까지 배웠습니다.",
+        [
+          { cat: "CAD", tools: "AutoCAD" },
+          { cat: "Modeling", tools: "SketchUp" },
+          { cat: "Rendering", tools: "Enscape" },
+          { cat: "Graphic Design", tools: "Illustrator" },
+        ]
+      ),
     },
     {
       title: 'CAD & SketchUp Tutoring A',
@@ -220,7 +287,16 @@
       thumb: 'assets/images/freelance02_thumb.jpg',
       intro: { en: 'From 2D Drafts to 3D Visualization in Interior Design', ko: '도면에서 3D 공간으로, 인테리어 디자인의 시각화' },
       pages: pageRange('freelance02', 1),
-      desc: PLACEHOLDER_DESC,
+      desc: projDesc(
+        "Seven lessons for a student with deep construction knowledge. We turned that experience into detailed drawings and 3D images.",
+        "시공을 잘 아는 분과 함께한 7회 수업입니다. 현장 지식을 자세한 도면과 3D 이미지로 옮겼습니다.",
+        [
+          { cat: "CAD", tools: "AutoCAD" },
+          { cat: "Modeling", tools: "SketchUp" },
+          { cat: "Rendering", tools: "Enscape" },
+          { cat: "Presentation", tools: "Gemini, PowerPoint" },
+        ]
+      ),
     },
     {
       title: 'CAD & SketchUp Tutoring B',
@@ -228,7 +304,15 @@
       thumb: 'assets/images/freelance03_thumb.jpg',
       intro: { en: 'Completing Spatial Details with CAD & SketchUp Integration', ko: '캐드와 스케치업의 연동으로 완성하는 공간 디테일' },
       pages: [null],
-      desc: PLACEHOLDER_DESC,
+      desc: projDesc(
+        "Lessons in drawing a plan in CAD and turning it into a 3D space in SketchUp.",
+        "CAD로 도면을 그리고, 그 도면을 스케치업에서 3D 공간으로 만드는 수업입니다.",
+        [
+          { cat: "CAD", tools: "AutoCAD" },
+          { cat: "Modeling", tools: "SketchUp" },
+          { cat: "Rendering", tools: "Enscape" },
+        ]
+      ),
     },
     {
       title: 'Architecture Software Tutoring B',
@@ -236,7 +320,17 @@
       thumb: 'assets/images/freelance04_thumb.jpg',
       intro: { en: 'Practical 3D Modeling and Data Management for Architecture Students', ko: '건축학도를 위한 실전 3D 모델링과 데이터 관리' },
       pages: pageRange('freelance04', 1),
-      desc: PLACEHOLDER_DESC,
+      desc: projDesc(
+        "Sixteen lessons over eight weeks with an architecture student. We learned the tools first, then finished a studio project together.",
+        "건축학과 학생과 8주 동안 16회 진행했습니다. 프로그램을 먼저 익히고, 학교 설계 과제를 끝까지 함께했습니다.",
+        [
+          { cat: "CAD", tools: "AutoCAD" },
+          { cat: "Modeling", tools: "SketchUp, Rhino" },
+          { cat: "Parametric Design", tools: "Grasshopper" },
+          { cat: "Mapping", tools: "QGIS" },
+          { cat: "Graphic Design", tools: "Illustrator" },
+        ]
+      ),
     },
     {
       title: 'Architectural Rendering Tutoring A',
@@ -244,7 +338,14 @@
       thumb: 'assets/images/freelance05_thumb.jpg',
       intro: { en: 'Expressing Realistic Light and Texture in Architectural Spaces', ko: '건축 공간의 빛과 질감을 사실적으로 표현하는 방법' },
       pages: pageRange('freelance05', 2),
-      desc: PLACEHOLDER_DESC,
+      desc: projDesc(
+        "Lessons in showing one house by day and by night, with a focus on light and materials.",
+        "집 한 채를 낮과 밤으로 표현하는 렌더링 수업입니다. 빛과 재질을 중심으로 다뤘습니다.",
+        [
+          { cat: "Modeling", tools: "Rhino" },
+          { cat: "Rendering", tools: "D5 Render, V-Ray" },
+        ]
+      ),
     },
     {
       title: 'Interior Modeling Freelance & Tutoring A',
@@ -252,7 +353,14 @@
       thumb: 'assets/images/freelance06_thumb.jpg',
       intro: { en: 'Modeling Residential Spaces Tailored to Lifestyles', ko: '사용자의 라이프스타일을 담은 주거 공간 모델링' },
       pages: pageRange('freelance06', 1),
-      desc: PLACEHOLDER_DESC,
+      desc: projDesc(
+        "I modeled an apartment in 3D and taught SketchUp from the basics over eight lessons.",
+        "아파트 한 세대를 3D로 만들고, 스케치업을 기초부터 8회 가르쳤습니다.",
+        [
+          { cat: "Modeling", tools: "SketchUp" },
+          { cat: "Rendering", tools: "Enscape" },
+        ]
+      ),
     },
     {
       title: 'CAD & SketchUp Tutoring C',
@@ -260,7 +368,15 @@
       thumb: 'assets/images/freelance07_thumb.jpg',
       intro: { en: 'Building Interiors through Accurate Drafting and Modeling', ko: '정확한 도면 설계와 모델링으로 구축하는 인테리어' },
       pages: pageRange('freelance07', 1),
-      desc: PLACEHOLDER_DESC,
+      desc: projDesc(
+        "Six lessons, from the first CAD line to a 3D model. We started online and finished in person.",
+        "CAD 첫 선부터 3D 모델까지 6회로 배운 수업입니다. 온라인으로 시작해 대면으로 마무리했습니다.",
+        [
+          { cat: "CAD", tools: "AutoCAD" },
+          { cat: "Modeling", tools: "SketchUp" },
+          { cat: "Rendering", tools: "D5 Render" },
+        ]
+      ),
     },
     {
       title: 'Interior Modeling Freelance & Tutoring B',
@@ -268,7 +384,15 @@
       thumb: 'assets/images/freelance08_thumb.jpg',
       intro: { en: 'Proposing Apartment Interiors with Efficient Circulation and Aesthetics', ko: '효율적인 동선과 심미성을 고려한 아파트 인테리어 제안' },
       pages: pageRange('freelance08', 2),
-      desc: PLACEHOLDER_DESC,
+      desc: projDesc(
+        "I modeled an apartment kitchen from its floor plan and taught the same process step by step.",
+        "아파트 주방을 평면도에서 3D로 만들고, 그 과정을 차근차근 가르쳤습니다.",
+        [
+          { cat: "CAD", tools: "AutoCAD" },
+          { cat: "Modeling", tools: "SketchUp" },
+          { cat: "Rendering", tools: "D5 Render" },
+        ]
+      ),
     },
     {
       title: 'Practical SketchUp Tutoring A',
@@ -276,7 +400,13 @@
       thumb: 'assets/images/freelance09_thumb.jpg',
       intro: { en: 'Practical SketchUp Optimization Know-How for Professionals', ko: '실무에 즉시 적용 가능한 스케치업 최적화 노하우' },
       pages: pageRange('freelance09', 1),
-      desc: PLACEHOLDER_DESC,
+      desc: projDesc(
+        "A short online course: three lessons with only the SketchUp skills needed at work.",
+        "실무에 필요한 스케치업만 골라 3회로 끝낸 온라인 수업입니다.",
+        [
+          { cat: "Modeling", tools: "SketchUp" },
+        ]
+      ),
     },
     {
       title: 'Industrial Design Tutoring A',
@@ -284,7 +414,16 @@
       thumb: 'assets/images/freelance10_thumb.jpg',
       intro: { en: 'Translating Ideas into Products: Industrial Design Modeling', ko: '아이디어를 제품으로 구현하는 산업디자인 모델링' },
       pages: pageRange('freelance10', 3),
-      desc: PLACEHOLDER_DESC,
+      desc: projDesc(
+        "Six lessons in turning ideas into shapes, from basic modeling to patterns made with Grasshopper.",
+        "아이디어를 형태로 만드는 6회 수업입니다. 기본 모델링부터 그래스호퍼 패턴까지 다뤘습니다.",
+        [
+          { cat: "CAD", tools: "AutoCAD" },
+          { cat: "Modeling", tools: "SketchUp, Rhino" },
+          { cat: "Parametric Design", tools: "Grasshopper" },
+          { cat: "Fabrication", tools: "3D Printing, Laser Cutting" },
+        ]
+      ),
     },
     {
       title: 'Clinic Interior Modeling Freelance & Tutoring',
@@ -292,7 +431,14 @@
       thumb: 'assets/images/freelance11_thumb.jpg',
       intro: { en: 'Medical Space Interiors Balancing Function and Patient Psychology', ko: '기능성과 환자의 심리를 고려한 의료 공간 인테리어' },
       pages: pageRange('freelance11', 5),
-      desc: PLACEHOLDER_DESC,
+      desc: projDesc(
+        "I modeled and rendered a clinic with a warm, calm mood, and taught the tools used to make it.",
+        "따뜻하고 편안한 분위기의 클리닉을 모델링하고 렌더링했습니다. 작업에 쓴 프로그램도 함께 가르쳤습니다.",
+        [
+          { cat: "Modeling", tools: "SketchUp, Rhino" },
+          { cat: "Parametric Design", tools: "Grasshopper" },
+        ]
+      ),
     },
     {
       title: 'CAD & SketchUp Tutoring D',
@@ -300,7 +446,16 @@
       thumb: 'assets/images/freelance12_thumb.jpg',
       intro: { en: 'Highly Detailed 2D/3D Workflow for Interior Design', ko: '디테일이 살아있는 2D/3D 인테리어 워크플로우' },
       pages: pageRange('freelance12', 1),
-      desc: PLACEHOLDER_DESC,
+      desc: projDesc(
+        "Seven lessons at the student's office. The goal was to draw quickly and accurately without outsourcing.",
+        "수강생 사무실에서 진행한 7회 수업입니다. 외주 없이 직접, 빠르고 정확하게 그리는 것이 목표였습니다.",
+        [
+          { cat: "CAD", tools: "AutoCAD" },
+          { cat: "Modeling", tools: "SketchUp" },
+          { cat: "Rendering", tools: "Enscape" },
+          { cat: "Presentation", tools: "Gemini, PowerPoint" },
+        ]
+      ),
     },
     {
       title: 'CAD & SketchUp Tutoring E',
@@ -308,7 +463,14 @@
       thumb: 'assets/images/freelance13_thumb.jpg',
       intro: { en: 'Building a Fast and Accurate Space Design Process', ko: '빠르고 정확한 공간 디자인 프로세스 구축하기' },
       pages: [null],
-      desc: PLACEHOLDER_DESC,
+      desc: projDesc(
+        "Lessons in building a small house in 3D from its floor plan, including furniture and stairs.",
+        "평면도 한 장으로 작은 집을 3D로 만드는 수업입니다. 가구와 계단까지 직접 넣어 봅니다.",
+        [
+          { cat: "CAD", tools: "AutoCAD" },
+          { cat: "Modeling", tools: "SketchUp" },
+        ]
+      ),
     },
     {
       title: 'Overseas Architecture Design Tutoring A',
@@ -316,15 +478,31 @@
       thumb: 'assets/images/freelance14_thumb.jpg',
       intro: { en: 'Exploring Logical and Experimental Designs of Overseas Architecture Schools', ko: '해외 건축대학의 논리적이고 실험적인 디자인 탐구' },
       pages: pageRange('freelance14', 3),
-      desc: PLACEHOLDER_DESC,
+      desc: projDesc(
+        "Online lessons for a student at a design school abroad. We practiced by modeling and rendering the Farnsworth House.",
+        "해외 디자인 학교 학생과 온라인으로 진행했습니다. 판스워스 하우스를 직접 모델링하고 렌더링하며 연습했습니다.",
+        [
+          { cat: "CAD", tools: "AutoCAD" },
+          { cat: "Modeling", tools: "SketchUp, Rhino" },
+          { cat: "Parametric Design", tools: "Grasshopper" },
+        ]
+      ),
     },
     {
       title: 'Playground Mounting Modeling & Drawing',
       field: 'Freelance Design | Playground Facility',
       thumb: 'assets/images/freelance15_thumb.jpg',
       intro: { en: 'Mounting Design for Safe and Creative Play Spaces', ko: '안전하고 창의적인 놀이 공간을 위한 마운팅 설계' },
-      pages: pageRange('freelance15', 4),
-      desc: PLACEHOLDER_DESC,
+      pages: pageRange('pf26_playground', 1),
+      desc: projDesc(
+        "Play mounds shaped like a volcano and an igloo. I made the 3D models and material sections, and the manufacturer built them.",
+        "화산과 이글루 모양의 놀이 언덕입니다. 3D 모델과 재료 단면은 제가 만들고, 실물은 제작처에서 만들었습니다.",
+        [
+          { cat: "Modeling", tools: "Rhino" },
+          { cat: "Parametric Design", tools: "Grasshopper" },
+          { cat: "Documentation", tools: "AutoCAD" },
+        ]
+      ),
     },
     {
       title: 'Hair Salon Interior Survey & Modeling',
@@ -332,7 +510,13 @@
       thumb: 'assets/images/freelance16_thumb.jpg',
       intro: { en: 'Commercial Space Modeling Based on Accurate Survey Data', ko: '정확한 실측 데이터를 바탕으로 한 상업 공간 모델링' },
       pages: pageRange('freelance16', 2),
-      desc: PLACEHOLDER_DESC,
+      desc: projDesc(
+        "I measured a hair salon on site and modeled it in 3D, with a rough stone wall as the main feature.",
+        "미용실을 직접 실측하고 3D로 만들었습니다. 거친 돌 느낌의 벽이 공간의 중심입니다.",
+        [
+          { cat: "Modeling", tools: "Rhino" },
+        ]
+      ),
     },
   ];
 
@@ -341,8 +525,13 @@
     freelance: FREELANCE_PROJECTS,
   };
 
-  // indices refer to positions in FREELANCE_PROJECTS above
+  // indices refer to positions in the matching *_PROJECTS array above
   const GALLERY_GROUPS = {
+    architecture: [
+      { label: 'Selected Works', note: '2024 - 2026 주요 설계 작업', indices: [0, 1, 2, 3, 4] },
+      { label: 'Extra Works', note: '알고리즘, 로봇, 구조 연구와 제작', indices: [5, 6, 7, 8, 9] },
+      { label: 'Studies', note: 'BIM과 그래스호퍼 연습', indices: [10, 11, 12, 13] },
+    ],
     freelance: [
       {
         label: 'Software & CAD Tutoring',
