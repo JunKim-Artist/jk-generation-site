@@ -32,7 +32,7 @@
       field: "Space Architecture | The Moon",
       thumb: 'assets/images/arch_nextearth_thumb.jpg',
       intro: { en: "How can we inhabit the Moon?", ko: "달에서의 건축, 그 육하원칙은 무엇인가?" },
-      pages: ['https://youtu.be/3YwSd8TGetM'].concat(pageRange('pf26_nextearth', 7)),
+      pages: ['https://youtu.be/3YwSd8TGetM'].concat(pageRange('pf26_nextearth', 7), ['assets/images/arch_nextearth_hero.jpg', 'assets/images/arch_nextearth_p17.jpg', 'assets/images/arch_nextearth_p18.jpg', 'assets/images/arch_nextearth_p14.jpg', 'assets/images/arch_nextearth_p15.jpg']),
       desc: projDesc(
         "I drew a 20.2 km city line from maps of slope, sunlight, communication and ice at the lunar south pole. At its starting point, robots build the first settlement with regolith blocks.",
         "달 남극의 경사, 햇빛, 통신, 얼음 지도에서 20.2 km의 도시 선을 찾았습니다. 그 시작점에 로봇이 레골리스 블록으로 첫 정착지를 짓습니다.",
@@ -71,7 +71,7 @@
       field: "Market Renovation | Tongin Market, Seoul, Korea",
       thumb: 'assets/images/arch_uncovering_thumb.jpg',
       intro: { en: "What does Tongin Market truly need?", ko: "통인시장에 진정 필요한 것은 무엇일까?" },
-      pages: pageRange('pf26_uncovering', 6),
+      pages: pageRange('pf26_uncovering', 6).concat(['assets/images/arch_uncovering_thumb.jpg', 'assets/images/arch_uncovering_p1.jpg']),
       desc: projDesc(
         "Two covers hide Tongin Market: a buried stream and a steel arcade. I replaced the arcade with timber, gave each shop a front yard, and opened the old stream in two places.",
         "통인시장은 복개된 옥류동천과 철골 아케이드, 두 겹으로 덮여 있습니다. 아케이드를 목구조로 바꾸고, 점포마다 앞마당을 만들고, 옛 물길을 두 곳에서 열었습니다.",
@@ -88,7 +88,7 @@
       field: "Cultural Complex | Seoripul, Seoul, Korea",
       thumb: 'assets/images/arch_bistro_thumb.jpg',
       intro: { en: "What are the fundamental roots of Seoripul?", ko: "서울 서리풀의 뿌리는 무엇일까?" },
-      pages: pageRange('pf26_bistro', 5),
+      pages: pageRange('pf26_bistro', 5).concat(['assets/images/arch_bistro_hero.jpg', 'assets/images/arch_bistro_p1.jpg']),
       desc: projDesc(
         "Seoripul, the old name of Seocho, means rice. I drew one line from a rice seed and folded it into a building, with a seed laboratory at one end and a dining hall at the other.",
         "서초동의 옛 이름 서리풀은 벼를 뜻합니다. 벼 씨앗에서 뽑은 한 줄을 띠로 접어, 한쪽은 종자연구소, 다른 쪽은 다이닝홀로 만들었습니다.",
@@ -105,7 +105,7 @@
       field: "Urban Regeneration | Paldal-gu, Suwon, Korea",
       thumb: 'assets/images/arch_reflow_thumb.jpg',
       intro: { en: "How do we reconnect the forgotten footsteps of Suwon?", ko: "수원의 잊힌 발걸음을 어떻게 이을 것인가?" },
-      pages: pageRange('pf26_tributary', 6),
+      pages: pageRange('pf26_tributary', 6).concat(['assets/images/arch_reflow_p2.jpg', 'assets/images/arch_reflow_p4.jpg']),
       desc: projDesc(
         "Visitors to Haenggung-dong stop at Jeongjo-ro. I added shops and a skywalk to an alley that was once a waterway, linking the neighborhood to the stream and the market.",
         "행궁동 방문객의 발걸음은 정조로에서 끊깁니다. 옛 배수로였던 796번길 골목에 상점과 공중보행로를 넣어 행궁동과 수원천, 지동시장을 이었습니다.",
@@ -122,7 +122,7 @@
       field: "Computational Design | The Moon",
       thumb: 'assets/images/pf26_lunar_thumb.jpg',
       intro: { en: "Where should the first house on the Moon go?", ko: "달의 첫 집은 어디에 놓아야 할까?" },
-      pages: pageRange('pf26_lunar', 2),
+      pages: pageRange('pf26_lunar', 2).concat(['assets/images/arch_nextearth_p04.jpg', 'assets/images/arch_nextearth_p05.jpg', 'assets/images/arch_nextearth_p06.jpg', 'assets/images/arch_nextearth_p07.jpg', 'assets/images/arch_nextearth_p08.jpg', 'assets/images/arch_nextearth_p09.jpg', 'assets/images/arch_nextearth_p13.jpg', 'assets/images/arch_nextearth_p16.jpg']),
       desc: projDesc(
         "I wrote an algorithm that finds sites and paths at the lunar south pole, then divided the domes and tunnels of the base into 1,337 blocks.",
         "달 남극에서 집 자리와 길을 찾는 알고리즘을 만들고, 기지의 돔과 터널을 1,337개의 블록으로 나눴습니다.",
@@ -138,7 +138,7 @@
       field: "Robotic Fabrication | Desktop Prototype",
       thumb: 'assets/images/pf26_robot_thumb.jpg',
       intro: { en: "Can a robot stack the blocks of a lunar base?", ko: "로봇이 달 기지의 블록을 쌓을 수 있을까?" },
-      pages: pageRange('pf26_robot', 2),
+      pages: pageRange('pf26_robot', 2).concat(['assets/images/arch_nextearth_p20.jpg', 'assets/images/arch_nextearth_p21.jpg']),
       desc: projDesc(
         "I built a six-motor robotic arm to test lunar block construction on a desk. It weighs a block, picks it up and stacks it.",
         "달 기지의 블록 시공을 책상 위에서 시험하려고 모터 여섯 개로 로봇팔을 만들었습니다. 블록의 무게를 재고, 집어서 쌓습니다.",
@@ -153,7 +153,7 @@
       field: "Structural Research | Tensegrity",
       thumb: 'assets/images/arch_mars_thumb.jpg',
       intro: { en: "What if architecture could transform?", ko: "영화 '트랜스포머'를 본 후, 건축의 변화를 상상하다." },
-      pages: pageRange('pf26_transform', 2),
+      pages: ['assets/video/arch_mars_p1.mp4'].concat(pageRange('pf26_transform', 2)),
       desc: projDesc(
         "Inspired by Galvatron in Transformers, I studied a tensegrity unit that drops as a tetrahedron and becomes a cube you can live in.",
         "영화 트랜스포머의 갈바트론에서 출발했습니다. 정사면체로 떨어져 정육면체 집으로 바뀌는 텐세그리티 구조를 연구했습니다.",
@@ -170,7 +170,7 @@
       field: "Memorial Pavilion | Nagasaki, Japan",
       thumb: 'assets/images/arch_blooming_thumb.jpg',
       intro: { en: "How can we memorialize the tragedy of Nagasaki?", ko: "나가사키의 아픔을 어떻게 기억할 것인가?" },
-      pages: pageRange('pf26_memorial', 2),
+      pages: pageRange('pf26_memorial', 2).concat(['assets/images/arch_nagasaki_hero.jpg', 'assets/images/arch_nagasaki_human.jpg', 'assets/images/arch_nagasaki_site.jpg']),
       desc: projDesc(
         "A memorial pavilion at ground zero in Nagasaki. Eight petals rise from the sunken ground and open to the sky.",
         "나가사키 원폭 폭심지에 놓은 추모 파빌리온입니다. 움푹 파인 바닥에서 여덟 장의 꽃잎이 피어나 하늘로 열립니다.",
@@ -463,7 +463,7 @@
       field: 'Freelance Design | Playground Facility',
       thumb: 'assets/images/freelance15_thumb.jpg',
       intro: { en: 'Mounting Design for Safe and Creative Play Spaces', ko: '안전하고 창의적인 놀이 공간을 위한 마운팅 설계' },
-      pages: pageRange('pf26_playground', 1),
+      pages: pageRange('pf26_playground', 1).concat(pageRange('freelance15', 4)),
       desc: projDesc(
         "Play mounds shaped like a volcano and an igloo. I made the 3D models and material sections, and the manufacturer built them.",
         "화산과 이글루 모양의 놀이 언덕입니다. 3D 모델과 재료 단면은 제가 만들고, 실물은 제작처에서 만들었습니다.",
