@@ -348,7 +348,7 @@
       ),
     },
     {
-      title: 'CAD & SketchUp Tutoring C',
+      title: 'CAD & SketchUp Tutoring B',
       field: 'Software Tutoring | Interior Design',
       thumb: 'assets/images/freelance07_thumb.jpg',
       intro: { en: 'Building Interiors through Accurate Drafting and Modeling', ko: '정확한 도면 설계와 모델링으로 구축하는 인테리어' },
@@ -426,7 +426,7 @@
       ),
     },
     {
-      title: 'CAD & SketchUp Tutoring D',
+      title: 'CAD & SketchUp Tutoring C',
       field: 'Software Tutoring | Interior Design',
       thumb: 'assets/images/freelance12_thumb.jpg',
       intro: { en: 'Highly Detailed 2D/3D Workflow for Interior Design', ko: '디테일이 살아있는 2D/3D 인테리어 워크플로우' },
